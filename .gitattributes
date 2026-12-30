@@ -1,0 +1,4 @@
+# Os arquivos saem do repositório byte a byte iguais aos que entraram.
+# Sem isso, o Git no Windows troca o fim de linha e a conferência por sha256
+# (_Sistema/manifesto.json) acusa diferença em arquivo que ninguém editou.
+* -text
